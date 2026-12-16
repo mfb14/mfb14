@@ -1,18 +1,55 @@
-### Hi there 👋
+<p align="center">
+  <img src="./profile/header.svg" alt="Mustafa Furkan Bilen — Backend & Voice Infrastructure Engineer" width="100%"/>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafafurkanbilen) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@furkanbilen4) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/10220928) 
+<p align="center">
+  <a href="https://linkedin.com/in/mustafafurkanbilen"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://medium.com/@furkanbilen4"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white"/></a>
+  <a href="https://stackoverflow.com/users/10220928"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white"/></a>
+</p>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mfb14&theme=default&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mfb14&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mfb14&theme=default&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## 👋 About
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+I build the backend behind phone calls. At **AssisTT** I lead software for IVR solutions — the systems that answer, route and talk to callers at scale.
 
----
-[![](https://visitcount.itsvg.in/api?id=mfb14&icon=0&color=0)](https://visitcount.itsvg.in)
+- 📞 **Telephony:** Asterisk installs & upgrades, SIP trunks, dialplan applications, outbound calling driven from Java over AMI (`asterisk-java`)
+- 🗣️ **Voice AI:** integrating TTS engines (Coqui TTS, Turkish models) with **UniMRCP**
+- 🐧 **Infrastructure:** Red Hat Enterprise Linux 9 server administration
+- 📊 **Observability:** centralizing logs from ~60 servers into Elasticsearch
+- 🎯 **Next:** going deeper into backend engineering — distributed systems, APIs, reliability
+- 🎮 **Side quest:** building a game with Unity
 
+## 🛠️ Tech Stack
+
+**Backend**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Telephony & Voice**  
+![Asterisk](https://img.shields.io/badge/Asterisk-F68F1E?style=for-the-badge&logo=asterisk&logoColor=white)
+![SIP](https://img.shields.io/badge/SIP-0d1117?style=for-the-badge&logo=webrtc&logoColor=white)
+![MRCP](https://img.shields.io/badge/UniMRCP-0d1117?style=for-the-badge&logo=voipdotms&logoColor=white)
+![Coqui TTS](https://img.shields.io/badge/Coqui_TTS-0d1117?style=for-the-badge&logo=python&logoColor=white)
+
+**Data & Infra**  
+![Red Hat](https://img.shields.io/badge/RHEL_9-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+
+## 📈 GitHub Activity
+
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" height="165"/>
+  <img src="./profile/top-langs.svg" alt="Top languages" height="165"/>
+</p>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="./profile/streak.svg" alt="GitHub streak"/></a>
+</p>
+
+<sub><i>Cards are regenerated daily by GitHub Actions — no third-party uptime dependency.</i></sub>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" font-family="'JetBrains Mono','Fira Code',Consolas,monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b2e"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+    <style>
+      .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+      .wave rect{animation:w 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes w{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+    </style>
+  </defs>
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke="#30363d"/>
+  <circle cx="26" cy="24" r="6" fill="#f7768e"/><circle cx="46" cy="24" r="6" fill="#e0af68"/><circle cx="66" cy="24" r="6" fill="#9ece6a"/>
+  <text x="450" y="29" fill="#565f89" font-size="13" text-anchor="middle">mustafa@rhel9: ~</text>
+  <text x="40" y="78" fill="#9ece6a" font-size="16">$ <tspan fill="#c0caf5">whoami</tspan></text>
+  <text x="40" y="118" fill="url(#acc)" font-size="34" font-weight="700">Mustafa Furkan Bilen</text>
+  <text x="40" y="152" fill="#a9b1d6" font-size="16">Backend &amp; Voice Infrastructure Engineer</text>
+  <text x="40" y="186" fill="#565f89" font-size="14">Java · Asterisk · SIP · MRCP · TTS · Linux<tspan class="cur" fill="#7aa2f7"> █</tspan></text>
+  <g class="wave" fill="#7aa2f7" opacity=".85">
+    <rect x="700" y="80" width="8" height="70" rx="4" style="animation-delay:0s"/>
+    <rect x="716" y="80" width="8" height="70" rx="4" style="animation-delay:.15s"/>
+    <rect x="732" y="80" width="8" height="70" rx="4" style="animation-delay:.3s" fill="#bb9af7"/>
+    <rect x="748" y="80" width="8" height="70" rx="4" style="animation-delay:.45s"/>
+    <rect x="764" y="80" width="8" height="70" rx="4" style="animation-delay:.6s" fill="#bb9af7"/>
+    <rect x="780" y="80" width="8" height="70" rx="4" style="animation-delay:.75s"/>
+    <rect x="796" y="80" width="8" height="70" rx="4" style="animation-delay:.9s" fill="#bb9af7"/>
+    <rect x="812" y="80" width="8" height="70" rx="4" style="animation-delay:1.05s"/>
+  </g>
+</svg>
