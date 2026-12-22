@@ -13,7 +13,6 @@
 I build the backend behind phone calls. At **AssisTT** I lead software for IVR solutions — the systems that answer, route and talk to callers at scale.
 
 - 📞 **Telephony:** Asterisk installs & upgrades, SIP trunks, dialplan applications, outbound calling driven from Java over AMI (`asterisk-java`)
-- 🗣️ **Voice AI:** integrating TTS engines (Coqui TTS, Turkish models) with **UniMRCP**
 - 🐧 **Infrastructure:** Red Hat Enterprise Linux 9 server administration
 - 📊 **Observability:** centralizing logs from ~60 servers into Elasticsearch
 - 🎯 **Next:** going deeper into backend engineering — distributed systems, APIs, reliability
