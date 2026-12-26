@@ -30,7 +30,7 @@ I build the backend behind phone calls. At **AssisTT** I lead software for IVR s
 ![Asterisk](https://img.shields.io/badge/Asterisk-F68F1E?style=for-the-badge&logo=asterisk&logoColor=white)
 ![SIP](https://img.shields.io/badge/SIP-0d1117?style=for-the-badge&logo=webrtc&logoColor=white)
 ![MRCP](https://img.shields.io/badge/UniMRCP-0d1117?style=for-the-badge&logo=voipdotms&logoColor=white)
-![Coqui TTS](https://img.shields.io/badge/Coqui_TTS-0d1117?style=for-the-badge&logo=python&logoColor=white)
+
 
 **Data & Infra**  
 ![Red Hat](https://img.shields.io/badge/RHEL_9-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
